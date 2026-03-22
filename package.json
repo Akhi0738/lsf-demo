@@ -1,0 +1,11 @@
+{
+  "name": "lsf-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start": "echo \"Run 'npm run dev:backend' and 'npm run dev:frontend' in separate terminals\""
+  }
+}
